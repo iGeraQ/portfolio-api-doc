@@ -1,0 +1,51 @@
+{
+    "profile": {
+        "name": "",
+        "label": "",
+        "bio": "",
+        "location": "",
+        "avatarUrl": "",
+        "socials": {
+            "github": "",
+            "linkedin": "",
+            "email": "",
+            "cv_link": ""
+        }
+    },
+    "tech_stack": [
+        {
+            "name": "",
+            "iconClass": "",
+            "color": ""
+        }
+    ],
+    "work_experience": [
+        {
+            "company": "",
+            "role": "",
+            "date_range": "",
+            "description": ""
+        }
+    ],
+    "education": [
+        {
+            "institution": "",
+            "degree": "",
+            "date": "",
+            "description": "",
+            "images": [],
+            "certificate_link": ""
+        }
+    ],
+    "projects": [
+        {
+            "id": 0,
+            "name": "",
+            "type": "",
+            "endpoint_simulation": "",
+            "description": "",
+            "tech_stack": [],
+            "repo_url": ""
+        }
+    ]
+}

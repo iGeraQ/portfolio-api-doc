@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Creative Themes & Animations */
+
+/* Chaos Mode */
+.theme-chaos {
+    filter: invert(1);
+    font-family: 'Courier New', Courier, monospace !important;
+    animation: glitch-shake 0.2s infinite;
+}
+
+@keyframes glitch-shake {
+    0% {
+        transform: translate(0, 0);
+    }
+
+    25% {
+        transform: translate(2px, 2px);
+    }
+
+    50% {
+        transform: translate(-2px, -2px);
+    }
+
+    75% {
+        transform: translate(2px, -2px);
+    }
+
+    100% {
+        transform: translate(-2px, 2px);
+    }
+}
+
+/* Minimal Mode */
+.theme-minimal {
+    filter: grayscale(100%);
+    border-radius: 0 !important;
+}
+
+.theme-minimal * {
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    background-image: none !important;
+    /* Hide complex gradients */
+}
+
+.theme-minimal body,
+.theme-minimal .bg-slate-950,
+.theme-minimal .bg-slate-900,
+.theme-minimal .bg-slate-900\/80,
+.theme-minimal .bg-slate-900\/50,
+.theme-minimal .bg-slate-900\/20 {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    border-color: #000000 !important;
+}
+
+.theme-minimal .text-slate-100,
+.theme-minimal .text-slate-200,
+.theme-minimal .text-slate-300,
+.theme-minimal .text-slate-400,
+.theme-minimal .text-emerald-400,
+.theme-minimal .text-blue-400,
+.theme-minimal .text-purple-400 {
+    color: #000000 !important;
+}
+
+/* Neon Mode */
+.theme-neon body,
+.theme-neon .bg-slate-950 {
+    background-color: #050505 !important;
+}
+
+.theme-neon * {
+    border-color: #0ff !important;
+    /* Cyan borders */
+}
+
+.theme-neon h1,
+.theme-neon h2,
+.theme-neon h3,
+.theme-neon button,
+.theme-neon svg {
+    color: #0f0 !important;
+    /* Neon Green text */
+    text-shadow: 0 0 5px #0f0, 0 0 10px #0f0;
+    filter: drop-shadow(0 0 2px #0f0);
+}
+
+.theme-neon .text-slate-400,
+.theme-neon .text-slate-500 {
+    color: #ff00ff !important;
+    /* Hot Pink secondary */
+    text-shadow: 0 0 2px #ff00ff;
+}
+
+.theme-neon div,
+.theme-neon section,
+.theme-neon button {
+    box-shadow: 0 0 5px rgba(0, 255, 255, 0.2), inset 0 0 10px rgba(0, 255, 255, 0.1) !important;
+}

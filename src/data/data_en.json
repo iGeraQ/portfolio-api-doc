@@ -1,0 +1,94 @@
+{
+    "profile": {
+        "name": "Alex Rivera",
+        "label": "Full-Stack Software Engineer",
+        "bio": "Passionate software engineer with over 5 years of experience building scalable web applications and distributed systems. Expert in cloud architecture and creating intuitive, high-performance user interfaces.",
+        "location": "San Francisco, CA",
+        "avatarUrl": "assets/images/profile.png",
+        "socials": {
+            "github": "https://github.com/alexrivera",
+            "linkedin": "https://linkedin.com/in/alexrivera",
+            "email": "alex.rivera@example.com",
+            "cv_link": "/assets/cv.pdf"
+        }
+    },
+    "tech_stack": [
+        {
+            "name": "React",
+            "iconClass": "devicon-react-original",
+            "color": "#61DAFB"
+        },
+        {
+            "name": "Node.js",
+            "iconClass": "devicon-nodejs-plain",
+            "color": "#339933"
+        },
+        {
+            "name": "TypeScript",
+            "iconClass": "devicon-typescript-plain",
+            "color": "#3178C6"
+        },
+        {
+            "name": "PostgreSQL",
+            "iconClass": "devicon-postgresql-plain",
+            "color": "#4169E1"
+        },
+        {
+            "name": "AWS",
+            "iconClass": "devicon-amazonwebservices-original",
+            "color": "#FF9900"
+        }
+    ],
+    "work_experience": [
+        {
+            "company": "TechFlow Solutions",
+            "role": "Senior Full-Stack Developer",
+            "date_range": "01/05/22 - Present",
+            "description": "Architecting scalable microservices using Node.js and AWS. Leading a team of 5 developers to deliver high-availability cloud solutions and optimizing database performance for millions of records."
+        },
+        {
+            "company": "Creative Code Studio",
+            "role": "Full-Stack Developer",
+            "date_range": "15/06/20 - 30/04/22",
+            "description": "Developed dynamic web applications using React and Express. Focused on performance optimization and implementing complex state management solutions."
+        }
+    ],
+    "education": [
+        {
+            "institution": "University of Technology",
+            "degree": "B.S. in Computer Science",
+            "date": "Graduated 2020",
+            "description": "Specialized in Software Engineering and Distributed Systems. Graduated with honors.",
+            "images": [],
+            "certificate_link": ""
+        }
+    ],
+    "projects": [
+        {
+            "id": 1,
+            "name": "CloudScale Monitoring",
+            "type": "DevOps Tool",
+            "endpoint_simulation": "GET /api/v1/metrics/health",
+            "description": "A real-time infrastructure monitoring dashboard that visualizes system health and resource consumption with automated alerting capabilities.",
+            "tech_stack": [
+                "Node.js",
+                "React",
+                "AWS"
+            ],
+            "repo_url": "https://github.com/alexrivera/cloudscale"
+        },
+        {
+            "id": 2,
+            "name": "Nexus Chat",
+            "type": "Web Application",
+            "endpoint_simulation": "POST /api/v1/chat/send",
+            "description": "Secure, end-to-end encrypted messaging platform featuring real-time communication via WebSockets and a responsive Material UI interface.",
+            "tech_stack": [
+                "TypeScript",
+                "Socket.io",
+                "Redis"
+            ],
+            "repo_url": "https://github.com/alexrivera/nexus-chat"
+        }
+    ]
+}

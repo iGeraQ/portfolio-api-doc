@@ -1,0 +1,94 @@
+{
+    "profile": {
+        "name": "Alex Rivera",
+        "label": "Ingeniero de Software Full-Stack",
+        "bio": "Ingeniero de software apasionado con más de 5 años de experiencia en la construcción de aplicaciones web escalables y sistemas distribuidos. Experto en arquitectura en la nube y en la creación de interfaces de usuario intuitivas y de alto rendimiento.",
+        "location": "San Francisco, CA",
+        "avatarUrl": "assets/images/profile.png",
+        "socials": {
+            "github": "https://github.com/alexrivera",
+            "linkedin": "https://linkedin.com/in/alexrivera",
+            "email": "alex.rivera@example.com",
+            "cv_link": "/assets/cv.pdf"
+        }
+    },
+    "tech_stack": [
+        {
+            "name": "React",
+            "iconClass": "devicon-react-original",
+            "color": "#61DAFB"
+        },
+        {
+            "name": "Node.js",
+            "iconClass": "devicon-nodejs-plain",
+            "color": "#339933"
+        },
+        {
+            "name": "TypeScript",
+            "iconClass": "devicon-typescript-plain",
+            "color": "#3178C6"
+        },
+        {
+            "name": "PostgreSQL",
+            "iconClass": "devicon-postgresql-plain",
+            "color": "#4169E1"
+        },
+        {
+            "name": "AWS",
+            "iconClass": "devicon-amazonwebservices-original",
+            "color": "#FF9900"
+        }
+    ],
+    "work_experience": [
+        {
+            "company": "TechFlow Solutions",
+            "role": "Desarrollador Senior Full-Stack",
+            "date_range": "01/05/22 - Actualidad",
+            "description": "Arquitectura de microservicios escalables utilizando Node.js y AWS. Liderazgo de un equipo de 5 desarrolladores para entregar soluciones en la nube de alta disponibilidad y optimización del rendimiento de bases de datos para millones de registros."
+        },
+        {
+            "company": "Creative Code Studio",
+            "role": "Desarrollador Full-Stack",
+            "date_range": "15/06/20 - 30/04/22",
+            "description": "Desarrollo de aplicaciones web dinámicas utilizando React y Express. Enfoque en la optimización del rendimiento e implementación de soluciones complejas de gestión de estado."
+        }
+    ],
+    "education": [
+        {
+            "institution": "Universidad de Tecnología",
+            "degree": "Grado en Ciencias de la Computación",
+            "date": "Graduado en 2020",
+            "description": "Especialización en Ingeniería de Software y Sistemas Distribuidos. Graduado con honores.",
+            "images": [],
+            "certificate_link": ""
+        }
+    ],
+    "projects": [
+        {
+            "id": 1,
+            "name": "CloudScale Monitoring",
+            "type": "Herramienta DevOps",
+            "endpoint_simulation": "GET /api/v1/metrics/health",
+            "description": "Un tablero de monitoreo de infraestructura en tiempo real que visualiza la salud del sistema y el consumo de recursos con capacidades de alerta automatizadas.",
+            "tech_stack": [
+                "Node.js",
+                "React",
+                "AWS"
+            ],
+            "repo_url": "https://github.com/alexrivera/cloudscale"
+        },
+        {
+            "id": 2,
+            "name": "Nexus Chat",
+            "type": "Aplicación Web",
+            "endpoint_simulation": "POST /api/v1/chat/send",
+            "description": "Plataforma de mensajería segura con cifrado de extremo a extremo que ofrece comunicación en tiempo real a través de WebSockets y una interfaz Material UI receptiva.",
+            "tech_stack": [
+                "TypeScript",
+                "Socket.io",
+                "Redis"
+            ],
+            "repo_url": "https://github.com/alexrivera/nexus-chat"
+        }
+    ]
+}
